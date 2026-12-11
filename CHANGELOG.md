@@ -1,5 +1,24 @@
 # HORDE changelog
 
+## 2.0.0 (2026-12-11)
+HORDE 2.0: heavier, and it plays like real dubstep. A free update for every
+HORDE 1.x license: the same license unlocks 2.0.
+- Heavy engine with a new WEIGHT knob: a sub-octave layer and a fat low-mid
+  body in every bass, a harder bass bus and a punchier drum bus.
+- STYLE picker: RIDDIM, TEAROUT, HEAVY, MELODIC, DEEP. Filters the presets and
+  steers DICE, MUTATE, the grooves and the grid for that style.
+- WUB lane: a wobble rate per step (1/2 to 1/32, triplets, dotted), locked to
+  your tempo, plus Shot and Sub cells. Triplet grids 1/8T and 1/16T.
+- The BUILD plays the drop's bass as a rising teaser; five build styles, and
+  DICE varies the build.
+- OVERDRIVE on the bass bus (CALL / ANSWER / SCREECH); drums and sub stay clean.
+- EXPORT MIDI next to EXPORT WAV. Output limiter at -1 dBTP.
+- 69 factory drops (28 classic + 41 style drops), 23 grooves, preset arrows.
+- New graveyard look with 5 skins: CRYPT, MOSS, BLOOD MOON, PHANTOM, PYRE.
+- Coming from 1.x: projects open with WEIGHT at 100 % (heavier and louder; set
+  WEIGHT to 0 % for the 1.x voices). Installs over 1.x.
+- Code-signed installers: Windows Authenticode, macOS Developer ID + notarized.
+
 ## 1.0.0 (2026-11-14)
 - First release. Hold one key and a whole heavy, bouncy dubstep drop plays,
   locked to your DAW's tempo: two basses answering each other on a 32-step
