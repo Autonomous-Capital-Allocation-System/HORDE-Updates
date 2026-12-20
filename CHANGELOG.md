@@ -1,5 +1,15 @@
 # HORDE changelog
 
+## 2.1.0 (2026-12-20)
+A free update for every HORDE license. New: a built-in EQ.
+- EQ button in the header: high-pass and low-pass (12, 24 or 48 dB/oct), low and
+  high shelf, three bells, drag the nodes over a live spectrum.
+- One-click shapes: SUB ONLY, LOWS, MIDS, HIGHS, NO SUB, FLAT. BYPASS for A/B.
+- Export WAV includes the EQ: export just the lows or just the highs of a drop.
+- Saved in presets and your project, automatable. Older presets and projects
+  open with the EQ flat and sound exactly as before.
+- Before the -1 dBTP output limiter, no added latency, no clicks.
+
 ## 2.0.0 (2026-12-11)
 HORDE 2.0: heavier, and it plays like real dubstep. A free update for every
 HORDE 1.x license: the same license unlocks 2.0.
