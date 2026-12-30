@@ -1,5 +1,21 @@
 # HORDE changelog
 
+## 2.2.0 (2026-12-30)
+
+HORDE 2.2.0 is a free update for existing HORDE customers. Open **Check for updates** in HORDE or download the installer for your platform. Quit your DAW before installing, then reopen it.
+
+**Start with your own beat.** New instances open with the kit off. Click **KIT OFF** to bring in the drums. The footer keeps **Perform** and **Rack** together, and **M / S** lets you solo several parts or clear all solos in one click.
+
+**Shape each hit.** In **Compose → Voice**, select Call, Answer or Screech. Drag four points over the played waveform to shape volume, filter, pitch and grit independently. Choose Punch, Pluck, Stab, Swell, Dive, Reverse or Gate as a starting point. Reset clears only the selected curve.
+
+**Bring your own sounds.** Drop WAV or AIFF files onto the voices or kit, choose folders for individual slots, lock your favourites and roll new combinations with Sound Dice. Projects and saved user presets keep a copy of the loaded sounds.
+
+**Write a pattern.** Draw and resize notes, edit pitch and wobble, then use Reply to turn the first bar into an answering phrase. Undo and redo let you compare pattern edits.
+
+**Control the mix.** Focus makes space in the low mids. Deep Range softens the lower part of the HORDE dial and leaves the upper range unchanged. Older projects retain their original macro response and start with neutral envelopes.
+
+The user guide covers Perform and Compose on pages 30–31, envelopes on page 32, and solos, kit controls and Deep Range on page 33.
+
 ## 2.1.0 (2026-12-20)
 A free update for every HORDE license. New: a built-in EQ.
 - EQ button in the header: high-pass and low-pass (12, 24 or 48 dB/oct), low and
