@@ -1,5 +1,13 @@
 # HORDE changelog
 
+## 2.2.1 (2026-12-30)
+
+If you own HORDE, nothing changes: every feature, sound and project works exactly as in 2.2.0, and your license unlocks it. Open **Check for updates** in HORDE or download the installer for your platform. Quit your DAW before installing, then reopen it.
+
+**Free trial.** There is still no time limit, and you can hear every HORDE sound, drop and section. The sound mutes for 1.5 seconds, first after 10 seconds and then every 22.5 seconds, and DICE rolls 3 times in each new instance. A license unlocks unlimited DICE, your own sounds, the output EQ, Export WAV and MIDI, and saving presets.
+
+**New since 2.1:** shape every hit, bring your own sounds, write patterns with Reply, start with your own beat, and Focus and Deep Range for the mix. See the [2.2.0 notes](https://github.com/Autonomous-Capital-Allocation-System/HORDE-Updates/releases/tag/v2.2.0).
+
 ## 2.2.0 (2026-12-30)
 
 HORDE 2.2.0 is a free update for existing HORDE customers. Open **Check for updates** in HORDE or download the installer for your platform. Quit your DAW before installing, then reopen it.
